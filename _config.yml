@@ -30,6 +30,8 @@ exclude:
   - AUDIT-2026-07.md
   - IMPLEMENTATION-2026-07.md
   - PLAN-SEO-2026-08.md
+  - PLAN-EXECUTION.md
+  - wiki/
   - skills-lock.json
 
   # Artefacts locaux
