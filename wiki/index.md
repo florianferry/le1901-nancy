@@ -40,6 +40,8 @@ wiki explique le pourquoi, pas le quoi.
 
 - [[reservation-vers-cocoonr-1901]] : tout bouton de réservation finit sur la fiche Cocoonr ;
   où vit son URL, pourquoi le calendrier y part directement, et un libellé par étape.
+- [[ajout-d-un-avis-voyageur-1901]] : les six endroits qu’un avis Airbnb neuf touche, la note à deux
+  décimales et l’avis cité à partir d’un « Sinon ».
 
 ## Référence
 
