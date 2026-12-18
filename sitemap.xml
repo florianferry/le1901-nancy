@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://le1901-nancy.fr/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/"/>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/en/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/"/>
@@ -112,7 +112,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/es/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/"/>
@@ -166,7 +166,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/de/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/"/>
@@ -220,7 +220,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/guide-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/guide-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-guide/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/guia-nancy/"/>
@@ -232,7 +232,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/en/nancy-guide/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/guide-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-guide/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/guia-nancy/"/>
@@ -244,7 +244,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/es/guia-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/guide-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-guide/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/guia-nancy/"/>
@@ -256,7 +256,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/de/nancy-reisefuehrer/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/guide-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-guide/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/guia-nancy/"/>
@@ -412,7 +412,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/dormir-place-stanislas/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/dormir-place-stanislas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/stay-near-place-stanislas/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/dormir-cerca-place-stanislas/"/>
@@ -424,7 +424,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/en/stay-near-place-stanislas/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/dormir-place-stanislas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/stay-near-place-stanislas/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/dormir-cerca-place-stanislas/"/>
@@ -436,7 +436,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/es/dormir-cerca-place-stanislas/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/dormir-place-stanislas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/stay-near-place-stanislas/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/dormir-cerca-place-stanislas/"/>
@@ -448,7 +448,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/de/ferienwohnung-place-stanislas/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/dormir-place-stanislas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/stay-near-place-stanislas/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/dormir-cerca-place-stanislas/"/>
@@ -508,7 +508,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/venir-a-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/venir-a-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/getting-to-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/como-llegar-a-nancy/"/>
@@ -520,7 +520,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/en/getting-to-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/venir-a-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/getting-to-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/como-llegar-a-nancy/"/>
@@ -532,7 +532,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/es/como-llegar-a-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/venir-a-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/getting-to-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/como-llegar-a-nancy/"/>
@@ -544,7 +544,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/de/anreise-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/venir-a-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/getting-to-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/como-llegar-a-nancy/"/>
@@ -556,7 +556,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/nancy-depuis-paris/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/nancy-depuis-paris/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-day-trip-from-paris/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/nancy-desde-paris/"/>
@@ -568,7 +568,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/en/nancy-day-trip-from-paris/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/nancy-depuis-paris/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-day-trip-from-paris/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/nancy-desde-paris/"/>
@@ -580,7 +580,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/es/nancy-desde-paris/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/nancy-depuis-paris/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-day-trip-from-paris/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/nancy-desde-paris/"/>
@@ -592,7 +592,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/de/nancy-ab-paris/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/nancy-depuis-paris/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-day-trip-from-paris/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/nancy-desde-paris/"/>
@@ -604,7 +604,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/saint-nicolas-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/saint-nicolas-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/saint-nicolas-christmas-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/san-nicolas-nancy/"/>
@@ -616,7 +616,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/en/saint-nicolas-christmas-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/saint-nicolas-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/saint-nicolas-christmas-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/san-nicolas-nancy/"/>
@@ -628,7 +628,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/es/san-nicolas-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/saint-nicolas-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/saint-nicolas-christmas-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/san-nicolas-nancy/"/>
@@ -640,7 +640,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/de/nikolausfest-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/saint-nicolas-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/saint-nicolas-christmas-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/san-nicolas-nancy/"/>
@@ -748,7 +748,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/agenda-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/agenda-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-events-calendar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/agenda-eventos-nancy/"/>
@@ -760,7 +760,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/en/nancy-events-calendar/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/agenda-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-events-calendar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/agenda-eventos-nancy/"/>
@@ -772,7 +772,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/es/agenda-eventos-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/agenda-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-events-calendar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/agenda-eventos-nancy/"/>
@@ -784,7 +784,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/de/veranstaltungen-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/agenda-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/nancy-events-calendar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/agenda-eventos-nancy/"/>
@@ -892,7 +892,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/que-faire-autour-de-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/que-faire-autour-de-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/day-trips-from-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/excursiones-desde-nancy/"/>
@@ -904,7 +904,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/en/day-trips-from-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/que-faire-autour-de-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/day-trips-from-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/excursiones-desde-nancy/"/>
@@ -916,7 +916,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/es/excursiones-desde-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/que-faire-autour-de-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/day-trips-from-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/excursiones-desde-nancy/"/>
@@ -928,7 +928,7 @@
   </url>
   <url>
     <loc>https://le1901-nancy.fr/de/ausfluege-ab-nancy/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://le1901-nancy.fr/que-faire-autour-de-nancy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://le1901-nancy.fr/en/day-trips-from-nancy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://le1901-nancy.fr/es/excursiones-desde-nancy/"/>

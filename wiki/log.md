@@ -113,3 +113,11 @@ Pages `hiver` (Nancy quand il pleut), `autour` (cinq excursions d’une journée
 pages : `hiver` rejoint « Choisir le moment », un groupe g6 « Sortir de Nancy » réunit les deux
 autres. Six liens entrants chacune. Faits datés et lacunes de sources dans
 [[faits-dates-des-articles-1901]].
+
+## 2026-12-18, actualités dépassées
+
+Page `noel` remise au temps juste après le défilé du 5 décembre 2026 (défilé et Saint Nicolas sur
+l’eau au passé, repères 2027), OUIGO au présent avec ses horaires sur la page `paris`, fermeture du
+château de Lunéville retirée de `autour`, `agenda` et `acces` alignés, `llms.txt` suivi. Temps de
+marche gare-appartement corrigé en allemand (8 → 13 min). Détail dans
+[[faits-dates-des-articles-1901]].
