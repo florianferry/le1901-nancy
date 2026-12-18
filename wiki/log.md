@@ -118,3 +118,11 @@ autres. Six liens entrants chacune. Faits datés et lacunes de sources dans
 
 Note Airbnb relevée à 4,89 sur 9 commentaires, deux avis de décembre ajoutés en tête du carrousel
 (PR #10). Le parcours d’ajout d’un avis est décrit dans [[ajout-d-un-avis-voyageur-1901]].
+
+## 2026-12-18, actualités dépassées
+
+Page `noel` remise au temps juste après le défilé du 5 décembre 2026 (défilé et Saint Nicolas sur
+l’eau au passé, repères 2027), OUIGO au présent avec ses horaires sur la page `paris`, fermeture du
+château de Lunéville retirée de `autour`, `agenda` et `acces` alignés, `llms.txt` suivi. Temps de
+marche gare-appartement corrigé en allemand (8 → 13 min). Détail dans
+[[faits-dates-des-articles-1901]].
