@@ -113,3 +113,8 @@ Pages `hiver` (Nancy quand il pleut), `autour` (cinq excursions d’une journée
 pages : `hiver` rejoint « Choisir le moment », un groupe g6 « Sortir de Nancy » réunit les deux
 autres. Six liens entrants chacune. Faits datés et lacunes de sources dans
 [[faits-dates-des-articles-1901]].
+
+## 2026-12-18, note 4,89 sur 9 avis, avis de Manon et Julia
+
+Note Airbnb relevée à 4,89 sur 9 commentaires, deux avis de décembre ajoutés en tête du carrousel
+(PR #10). Le parcours d’ajout d’un avis est décrit dans [[ajout-d-un-avis-voyageur-1901]].
